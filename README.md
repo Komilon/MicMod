@@ -1,184 +1,113 @@
-# 🎙️ MicMod v2.0 - Голосовой модулятор в реальном времени
+# 🎙️ MicMod v2.0 - Real-time Voice Modulator
 
-**MicMod** - это профессиональный голосовой модулятор для Windows с поддержкой множества эффектов обработки звука в реальном времени.
+**[English](README_EN.md)** | **[Русский](README_RU.md)**
+
+---
+
+<div align="center">
 
 ![Version](https://img.shields.io/badge/version-2.0-blue)
 ![Python](https://img.shields.io/badge/python-3.8+-green)
 ![License](https://img.shields.io/badge/license-MIT-orange)
+![Platform](https://img.shields.io/badge/platform-Windows-blue)
 
-## ✨ Возможности
+**Professional voice modulator with 10 real-time audio effects**
 
-### 🎛️ 10 профессиональных аудио эффектов:
+[Download](https://github.com/Komilon/MicMod/releases/latest) • [Documentation](README_EN.md) • [Документация](README_RU.md)
 
-1. **MicTroll** - оригинальный эффект ухудшения качества микрофона
-   - Прерывание голоса
-   - Искажение сигнала
-   - Различные типы шума (White, Square, Triangle)
-   - Bit Crush (битовое сжатие)
-   - Bass Boost
+</div>
 
-2. **Reverberation** - профессиональная реверберация (алгоритм Шредера)
-   - Comb-фильтры для ранних отражений
-   - Allpass-фильтры для диффузии
-   - Настройка размера помещения (от комнаты до собора)
-   - Контроль длительности хвоста
-   - Приглушение высоких частот
+---
 
-3. **Telephone** - эффект телефонного разговора
-   - Частотное ограничение 300-3400 Hz
-   - Характерное искажение
+## 🌟 Features
 
-4. **Underwater** - подводный эффект
-   - Низкочастотная фильтрация
-   - "Булькающая" модуляция
+- **10 Professional Audio Effects**: MicTroll, Reverb, Pitch Shift, Echo, and more
+- **Real-time Processing**: Minimal latency for live streaming and gaming
+- **Schroeder Reverb Algorithm**: Professional-grade reverb with Comb and Allpass filters
+- **Modern Dark UI**: Intuitive interface with fully adjustable parameters
+- **Virtual Audio Cable Support**: Works with Discord, Skype, Zoom, OBS, and more
 
-5. **Robot** - роботизированный голос
-   - Настраиваемая частота модуляции
-   - Регулируемая интенсивность
+## 📦 Quick Start
 
-6. **Pitch Shift** - изменение высоты тона
-   - Диапазон: -12 до +12 полутонов
-   - Для создания эффектов "бурундук" или "демон"
+### Option 1: Ready-to-use Executable (Recommended)
 
-7. **Echo** - эхо с задержкой
-   - Настраиваемое время задержки
-   - Регулируемое затухание
+1. Download `MicMod.exe` from [Releases](https://github.com/Komilon/MicMod/releases/latest)
+2. Install [Virtual Audio Cable](https://vb-audio.com/Cable/)
+3. Run MicMod and select your effect
+4. Set "CABLE Output" as your microphone in Discord/Skype
 
-8. **Distortion** - дисторшн/перегруз
-   - Для агрессивного звучания
-
-9. **Chorus** - хорус эффект
-   - Создает эффект "хора" из одного голоса
-
-10. **None** - без эффектов (чистый сигнал)
-
-### 🎨 Особенности:
-
-- ⚡ **Обработка в реальном времени** - минимальная задержка
-- 🎚️ **Полностью настраиваемые эффекты** - все параметры регулируются слайдерами
-- 🎨 **Современный темный интерфейс** - удобный и приятный для глаз
-- 🔊 **Поддержка Virtual Audio Cable** - работа с любыми приложениями
-- 💾 **Компактный размер** - готовый .exe файл
-
-## 📦 Установка
-
-### Вариант 1: Использование готового .exe файла (рекомендуется)
-
-1. Скачайте файл `MicMod.exe` из раздела [Releases](../../releases)
-2. Установите [Virtual Audio Cable](https://vb-audio.com/Cable/)
-3. Запустите `MicMod.exe`
-
-### Вариант 2: Запуск из исходного кода
+### Option 2: Run from Source
 
 ```bash
-# Клонируйте репозиторий
-git clone https://github.com/Maden4ik/MicMod.git
+git clone https://github.com/Komilon/MicMod.git
 cd MicMod
-
-# Установите зависимости
 pip install sounddevice numpy scipy PyQt5
 
-# Запустите программу
+# English version
+python MicMod_EN.py
+
+# Russian version
 python MicMod.py
 ```
 
-## 🚀 Использование
+## 🎛️ Available Effects
 
-1. **Установите Virtual Audio Cable** (обязательно!)
-   - Скачайте с [официального сайта](https://vb-audio.com/Cable/)
-   - Установите и перезагрузите компьютер
+| Effect | Description |
+|--------|-------------|
+| **MicTroll** | Voice degradation with interruption, distortion, and noise |
+| **Reverberation** | Professional Schroeder reverb (room/hall/cathedral) |
+| **Telephone** | Classic phone call sound (300-3400 Hz) |
+| **Underwater** | Underwater effect with low-pass filter |
+| **Robot** | Robotic voice with adjustable modulation |
+| **Pitch Shift** | Change pitch by -12 to +12 semitones |
+| **Echo** | Echo effect with adjustable delay and decay |
+| **Distortion** | Distortion/overdrive for aggressive sound |
+| **Chorus** | Chorus effect creating "choir" from single voice |
 
-2. **Запустите MicMod**
-   - Откройте `MicMod.exe` или запустите `python MicMod.py`
+## 📸 Screenshots
 
-3. **Выберите эффект**
-   - В выпадающем меню выберите нужный эффект
-   - Настройте параметры с помощью слайдеров
+<div align="center">
+<img src="https://via.placeholder.com/600x400/1E1E2E/7A6ABA?text=MicMod+Interface" alt="MicMod Interface">
+</div>
 
-4. **Запустите обработку**
-   - Нажмите кнопку "▶ Запустить"
+## 🛠️ System Requirements
 
-5. **Настройте приложения**
-   - В Discord/Skype/Zoom выберите "CABLE Output (VB-Audio Virtual Cable)" как источник микрофона
-   - Говорите в ваш реальный микрофон - эффект будет применяться автоматически
+- **OS**: Windows 7/8/10/11
+- **Dependencies**: Virtual Audio Cable
+- **RAM**: 2 GB (recommended)
+- **Python**: 3.8+ (for source version)
 
-## 🎛️ Настройка эффектов
+## 📚 Documentation
 
-### Reverberation (Реверберация)
-- **Сила эффекта (Wet)**: 0.0-1.0 - баланс между сухим и обработанным сигналом
-- **Длительность хвоста (Feedback)**: 0.2-0.92 - время звучания реверберации
-- **Размер помещения**: 0.5-2.0 - от маленькой комнаты до концертного зала
-- **Приглушение высоких (Damping)**: 0.0-0.95 - имитация поглощения высоких частот
+- **English**: [README_EN.md](README_EN.md)
+- **Русский**: [README_RU.md](README_RU.md)
 
-### MicTroll
-- **Шанс прерывания**: вероятность внезапного отключения звука
-- **Шанс искажения**: вероятность применения искажения
-- **Степень искажения**: сила эффекта искажения
-- **Тип шума**: White/Square/Triangle
-- **Количество шума**: уровень фонового шума
-- **Bit Crush**: снижение битности (1-16 бит)
-- **Bass Boost**: усиление низких частот
+## 🤝 Contributing
 
-### Pitch Shift
-- **Сдвиг высоты**: -12 до +12 полутонов
-  - Отрицательные значения = ниже голос
-  - Положительные значения = выше голос
+Contributions are welcome! Please feel free to submit a Pull Request.
 
-### Echo
-- **Задержка**: 0.1-1.0 секунды
-- **Затухание**: 0.0-1.0 - сила повторений
+## 📄 License
 
-## 🛠️ Технические детали
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-### Используемые технологии:
-- **Python 3.8+**
-- **PyQt5** - графический интерфейс
-- **sounddevice** - работа с аудио
-- **NumPy** - обработка массивов
-- **SciPy** - цифровая обработка сигналов (фильтры)
-
-### Архитектура реверберации:
-Реализован классический алгоритм Шредера:
-- 4 параллельных Comb-фильтра (задержки: 29.7, 37.1, 41.1, 43.7 мс)
-- 2 последовательных Allpass-фильтра (задержки: 5.0, 1.7 мс)
-- Опциональное приглушение высоких частот (damping)
-
-### Системные требования:
-- Windows 7/8/10/11
-- Virtual Audio Cable
-- 2 ГБ RAM (рекомендуется)
-
-## 📝 Компиляция
-
-Для создания собственного .exe файла:
-
-```bash
-pip install pyinstaller
-python -m PyInstaller --onefile --windowed --name=MicMod MicMod.py
-```
-
-Готовый файл будет в папке `dist/MicMod.exe`
-
-## 🤝 Вклад в проект
-
-Приветствуются любые улучшения! Создавайте Pull Request или Issues.
-
-## 📄 Лицензия
-
-MIT License - свободное использование и модификация.
-
-## 👨‍💻 Автор
+## 👨‍💻 Author
 
 **Maden4ik**
 - 💬 Telegram: [@Maden4ikArts](https://t.me/Maden4ikArts)
 - 🐙 GitHub: [@Maden4ik](https://github.com/Maden4ik)
 
-## 🌟 Благодарности
+## 🌟 Acknowledgments
 
-- Оригинальная идея MicTroll
-- Алгоритм реверберации Шредера
-- Сообщество разработчиков аудио DSP
+- Original MicTroll concept
+- Schroeder reverb algorithm
+- Audio DSP community
 
 ---
 
-⭐ Если проект понравился - поставьте звездочку!
+<div align="center">
+
+**⭐ If you like this project, give it a star!**
+
+Made with ❤️ by Maden4ik
+
+</div>
